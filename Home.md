@@ -1,5 +1,8 @@
 The PortaPack is a hardware add-on for the HackRF One software-defined radio.
 
+The HAVOC firmware may be useful if you're feeling playful.
+See [HAVOC].
+
 ## Getting Started
 
 * [Assembling your PortaPack](Assembly)
