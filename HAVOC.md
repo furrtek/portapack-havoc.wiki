@@ -1,5 +1,3 @@
-Welcome to the portapack-hackrf/HAVOC wiki!
-
 # Play dead
 This mode is placed at the top of the main menu list to make it quickly operable in case of emergency (power on, select, select).
 The purpose of this mode is to fake a blocking error to prevent a suspecting person to inspect and guess what the other modes do.
