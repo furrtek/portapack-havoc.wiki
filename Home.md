@@ -16,6 +16,9 @@ Put the HackRF in DFU mode and:
     make program
 
 # How to use
+
+![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/mainmenu.png)
+
 * [[PWM RSSI output]]
 * [[Play Dead mode]]
 * [[Stealth mode]]
