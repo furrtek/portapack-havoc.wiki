@@ -15,6 +15,13 @@ Put the HackRF in DFU mode and:
     cmake ..
     make program
 
+Upon reboot, _play dead_ may be enabled; this is indicated by a firmware error, such as the following:
+    Firmware error 0x14008000
+To exit this, press: up - down - left - right - center button.  (You can disable this by editing: settings -> disable login )
+
+
+
+
 # How to use
 
 ![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/mainmenu.png)
