@@ -1,0 +1,1 @@
+The screenshot button copies the display's content in a numbered PNG file to the root of the SD card.
