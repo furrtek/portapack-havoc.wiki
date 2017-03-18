@@ -1,40 +1,36 @@
-# How to build and flash
+# Updating
 
-Required:
+How to update your PortaPack's firmware: [[Updating firmware]]
 
-* [GCC-ARM-Embedded](https://launchpad.net/gcc-arm-embedded)
-* [CMake 2.8.9 or newer](https://cmake.org/download/)
-* [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
+# How to use the main UI
 
-Put the HackRF in DFU mode and:
+The top bar is always present. From left to right, it shows:
 
-    git clone https://github.com/furrtek/portapack-havoc.git
-    cd portapack-havoc
-    mkdir build
-    cd build
-    cmake ..
-    make program
-
-Upon reboot, _play dead_ may be enabled; this is indicated by a firmware error, such as the following:
-
-    Firmware error 0x14008000
-
-To exit this, press: up - down - left - right - center button.  (You can disable this by editing: settings -> disable login )
-
-
-
-
-# How to use
+* A "back" button, if it is possible to go to the previous UI screen.
+* The current screen/app title.
+* The [[stealth mode]] toggle button (green if enabled).
+* The [[text entry]] mode select button.
+* The [[screenshot]] button.
+* The [[sleep]] button.
+* The SD card's status.
 
 ![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/mainmenu.png)
 
-* [[PWM RSSI output]]
+# App/mode specifics
+
+* [[Close Call]]
+* [[CW generator]]
+* [[Frequency manager]]
+* [[Jammer]]
+* [[LCR transmitter]]
+* [[Microphone transmitter]]
+* [[Morse transmitter]]
 * [[Play Dead mode]]
-* [[Stealth mode]]
-* [[Unistroke text entry]]
 * [[POCSAG receiver]]
 * [[POCSAG transmitter]]
-* [[Morse transmitter]]
-* [[Xy/Ep transmitter]]
-* [[LCR transmitter]]
+* [[PWM RSSI output]]
 * [[RDS transmitter]]
+* [[Soundboard]]
+* [[Stealth mode]]
+* [[Unistroke text entry]]
+* [[Xy/Ep transmitter]]
