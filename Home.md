@@ -1,6 +1,6 @@
-# Updating
+# Flashing the firmware
 
-How to update your PortaPack's firmware: [[Updating firmware]]
+How to change your PortaPack's firmware: [[Updating firmware]]
 
 # How to use the main UI
 
