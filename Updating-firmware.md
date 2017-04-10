@@ -1,10 +1,16 @@
+Note that the HackRF's DFU mode is a hardware feature and will therefore be always available even if updating goes wrong. You can't brick your HackRF with software.
+
+If something goes wrong, update your HackRF back to a working image or use the [original firmware](https://github.com/sharebrained/portapack-hackrf).
+
+# Flashing procedure
+
 Required:
 
-* A recent version of [GCC-ARM-Embedded](https://launchpad.net/gcc-arm-embedded)
+* The latest version of [GCC-ARM-Embedded](https://launchpad.net/gcc-arm-embedded)
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
 
-Make the binary image (or use the one already made):
+Build the binary image (or use the already built binary [here](https://github.com/furrtek/portapack-havoc/blob/master/firmware/portapack-h1-havoc.bin)):
 
     git clone https://github.com/furrtek/portapack-havoc.git
     cd portapack-havoc
@@ -13,15 +19,17 @@ Make the binary image (or use the one already made):
     cmake ..
     make firmware
 
-Put the HackRF in DFU mode (keep the reset button pressed and click on the DFU button). From the firmware/ directory, run:
+Give it some time. Put your HackRF in DFU mode (keep the reset button pressed and click on the DFU button). Then, upload the DFU update program with dfu-util: from the firmware/ directory, run:
 
     dfu-util --device 1fc9:000c --download hackrf_one_usb_ram.dfu --reset
 
-Then run:
+Then, flash the HackRF with the HAVOC firmware:
 
     make program
 
-After updating your PortaPack, the [[play dead mode]] may be enabled; this is indicated by a firmware error, such as the following:
+#First boot
+
+After updating, the [[play dead mode]] may be enabled; this is indicated by a random firmware error, such as the following:
 
     Firmware error 0x14008000
 
