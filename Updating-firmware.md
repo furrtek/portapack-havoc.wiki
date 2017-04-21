@@ -23,9 +23,14 @@ Give it some time. Put your HackRF in DFU mode (keep the reset button pressed an
 
     dfu-util --device 1fc9:000c --download hackrf_one_usb_ram.dfu --reset
 
-Then, flash the HackRF with the HAVOC firmware:
+The HackRF firmware is now running from the microcontroller's RAM. Do not reset the HackRF at this point. Flash the HackRF with the HAVOC firmware:
 
     make program
+
+Alternatively, the HackRF may be flashed using the pre-built binary of the HAVOC firmware, located [here](https://github.com/furrtek/portapack-havoc/blob/master/firmware/portapack-h1-havoc.bin):
+
+    hackrf_spiflash -w portapack-h1-havoc.bin
+
 
 #First boot
 
