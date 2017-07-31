@@ -21,7 +21,7 @@ Build the binary image (or use the already built binary [here](https://github.co
 
 Give it some time. Put your HackRF in DFU mode (keep the reset button pressed and click on the DFU button). Then, upload the DFU update program with dfu-util: from the firmware/ directory, run:
 
-    dfu-util --device 1fc9:000c --download hackrf_one_usb_ram.dfu --reset
+    dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset
 
 The HackRF firmware is now running from the microcontroller's RAM. Do not reset the HackRF at this point. Flash the HackRF with the HAVOC firmware:
 
