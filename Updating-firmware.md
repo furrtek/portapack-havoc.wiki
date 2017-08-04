@@ -10,6 +10,19 @@ Required:
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
 
+From a new install of Ubuntu:  (This will install the latest ARM-GCC-Embedded and everything you need to build and flash)
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get dist-upgrade
+    sudo apt-get remove gcc-arm-none-eabi binutils
+    sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
+    sudo apt-get update
+    sudo apt-get install gcc-arm-embedded
+    sudo apt-get install dfu-util
+    sudo apt-get install cmake
+    sudo apt-get install git
+
 Build the binary image (or use the already built binary [here](https://github.com/furrtek/portapack-havoc/blob/master/firmware/portapack-h1-havoc.bin)):
 
     git clone https://github.com/furrtek/portapack-havoc.git
