@@ -45,7 +45,7 @@ Alternatively, the HackRF may be flashed using the pre-built binary of the HAVOC
     hackrf_spiflash -w portapack-h1-havoc.bin
 
 
-#First boot
+# First boot
 
 After updating, the [[play dead mode]] may be enabled; this is indicated by a random firmware error, such as the following:
 
