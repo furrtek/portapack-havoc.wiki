@@ -4,7 +4,7 @@ The firmware binary is not always up to date with the current code. Building fro
 
 # Flashing the firmware
 
-How to flash your PortaPack: [[Updating firmware]]
+How to flash your PortaPack: [[Flashing firmware|Flashing]]
 
 # How to use the main UI
 
