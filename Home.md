@@ -1,6 +1,10 @@
+# Building the firmware
+
+The firmware binary is not always up to date with the current code. Building from source is pretty easy (on Ubuntu), please follow [[these steps|Building from source]].
+
 # Flashing the firmware
 
-How to change your PortaPack's firmware: [[Updating firmware]]
+How to flash your PortaPack: [[Updating firmware]]
 
 # How to use the main UI
 
@@ -9,7 +13,7 @@ The top bar is always present. From left to right, it shows:
 * A "back" button, if it is possible to go to the previous UI screen.
 * The current screen/app title.
 * The [[stealth mode]] toggle button (green if enabled).
-* The [[text entry]] mode select button.
+* The [[text entry]] mode select button (currently disabled as being not very useful).
 * The [[screenshot]] button.
 * The [[sleep]] button.
 * The SD card's status.
@@ -18,6 +22,8 @@ The top bar is always present. From left to right, it shows:
 
 # App/mode specifics
 
+* [[ADS-B receiver]]
+* [[ADS-B transmitter]]
 * [[Close Call]]
 * [[CW generator]]
 * [[Frequency manager]]
@@ -29,6 +35,7 @@ The top bar is always present. From left to right, it shows:
 * [[POCSAG receiver]]
 * [[POCSAG transmitter]]
 * [[PWM RSSI output]]
+* [[Radiosonde receiver]]
 * [[RDS transmitter]]
 * [[Soundboard]]
 * [[Stealth mode]]
