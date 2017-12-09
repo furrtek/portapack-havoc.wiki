@@ -5,7 +5,7 @@ Required:
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
 ---
 For Ubuntu:
-There's a [PPA available]((https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) that contains up to the latest GCC-ARM** 
+There's a [PPA available](https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) that contains up to the latest GCC-ARM** 
 
 To add and update:
 ```
