@@ -3,7 +3,20 @@ Required:
 * The latest version of [GCC-ARM-Embedded](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm)
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
+---
+For Ubuntu:
+There's a [PPA available]((https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) that contains up to the latest GCC-ARM** 
 
+To add and update:
+```
+sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
+sudo apt-get update
+```
+Once you've updated your index, you can now install the package:
+```
+sudo apt-get install gcc-arm-embedded
+```
+---
 **It is necessary to use the latest version of GCC-ARM** (6.3.1 20170620 works). The default Ubuntu package is outdated and will produce errors during compilation.
 
 To install the arm.com version, unpack the files in /usr/local/gcc-arm-none-eabi-6-2017-q2-update/ for example, and edit the /firmware/toolchain-arm-cortex-m.cmake file.
