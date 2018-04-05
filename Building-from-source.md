@@ -1,5 +1,6 @@
 Required:
 
+
 * The latest version of [GCC-ARM-Embedded](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm)
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
