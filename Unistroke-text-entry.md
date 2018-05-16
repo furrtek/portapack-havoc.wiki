@@ -1,3 +1,5 @@
+UPDATE: This is disabled right now, as it takes quite a lot of firmware space and usefulness is limited (AKA nobody uses this).
+
 Unistroke is a touchscreen text entry method requiring only one stroke per letter. Here is the alphabet reference:
 
 ![Unistroke alphabet](https://github.com/furrtek/portapack-havoc/blob/master/doc/unistroke.png)
