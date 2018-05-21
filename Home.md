@@ -1,6 +1,8 @@
 # Building the firmware
 
-The firmware binary is not always up to date with the current code. Building from source is pretty easy (on Ubuntu), please follow [[these steps|Building from source]].
+The firmware binary (`/firmware/portapack-h1-havoc.bin`) is not always up to date with the current code. This is done on purpose to avoid providing untested or WIP code in the ready-to-go file.
+
+Building from source is pretty easy on Ubuntu, please follow [[these steps|Building from source]].
 
 # Flashing the firmware
 
@@ -16,7 +18,7 @@ The top bar is always present. From left to right, it shows:
 * The [[text entry]] mode select button (currently disabled as being not very useful).
 * The [[screenshot]] button.
 * The [[sleep]] button.
-* The SD card's status.
+* The SD card status.
 
 ![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/mainmenu.png)
 
@@ -24,8 +26,9 @@ The top bar is always present. From left to right, it shows:
 
 * [[ADS-B receiver]]
 * [[ADS-B transmitter]]
+* [[Analog audio receiver]]
 * [[Close Call]]
-* [[CW generator]]
+* [[Signal generator]]
 * [[Frequency manager]]
 * [[Jammer]]
 * [[LCR transmitter]]
@@ -34,7 +37,7 @@ The top bar is always present. From left to right, it shows:
 * [[Play Dead mode]]
 * [[POCSAG receiver]]
 * [[POCSAG transmitter]]
-* [[PWM RSSI output]]
+* [[Pitch RSSI output]]
 * [[Radiosonde receiver]]
 * [[RDS transmitter]]
 * [[Soundboard]]
