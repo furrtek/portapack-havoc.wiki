@@ -1,6 +1,6 @@
 Required:
 
-* Ubuntu Xenial (16.04)
+* Ubuntu Xenial (16.04.1)
 * The latest version of [GCC-ARM-Embedded](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm)
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
@@ -43,6 +43,12 @@ Then, install the other requirements if needed:
 sudo apt-get install dfu-util
 sudo apt-get install cmake
 sudo apt-get install git
+$ wget https://bootstrap.pypa.io/get-pip.py
+$ sudo python2.7 get-pip.py
+
+sudo pip install pyyaml
+
+
 ```
 
 Clone the repository and let gcc do the work:
