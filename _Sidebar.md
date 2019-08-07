@@ -4,6 +4,7 @@ Receivers
 * [[AIS]]
 * [[AFSK]]
 * [[Analog audio receiver]]
+* [[Capture]]
 * [[POCSAG receiver]]
 * [[Radiosonde receiver]]
 * [[TPMS]]
