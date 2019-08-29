@@ -5,6 +5,22 @@ Required:
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
 ---
+For Arch Linux : 
+Install the package [gcc-arm-none-eabi-bin](http://aur.archlinux.org/packages/gcc-arm-none-eabi-bin) from the AUR.
+
+Then, install the other requirements if needed:
+
+```
+sudo pacman -S dfu-util
+sudo pacman -S cmake
+sudo pacman -S git
+$ wget https://bootstrap.pypa.io/get-pip.py
+$ sudo python2.7 get-pip.py
+
+sudo pip install pyyaml
+
+```
+---
 For Ubuntu:
 There's a [PPA available](https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) that contains up to the latest GCC-ARM** 
 
@@ -48,8 +64,9 @@ $ sudo python2.7 get-pip.py
 
 sudo pip install pyyaml
 
-
 ```
+
+---
 
 Clone the repository and let gcc do the work:
 
