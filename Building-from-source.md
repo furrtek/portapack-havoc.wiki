@@ -73,6 +73,7 @@ Clone the repository and let gcc do the work:
 ```
 git clone https://github.com/furrtek/portapack-havoc.git
 cd portapack-havoc
+git submodule update --init --recursive
 mkdir build
 cd build
 cmake ..
