@@ -51,9 +51,9 @@ sudo nano /etc/environment
 PATH="{existing path string}:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin"
 ...
 ```
-Edit the {porta-pack_source_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version)
+Edit the {porta-pack_source_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done each time you download the portapack source). You must wait to run this command until after you clone the git repository later in the install steps.
 ```
-sed -i -e 's:arm-none-eabi-g:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g:g {porta-pack_source_folder}/firmware/toolchain-arm-cortex-m.cmake
+sed -i -e 's:arm-none-eabi-g:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g:g' firmware/toolchain-arm-cortex-m.cmake
 ```
 Replace "arm-none-eabi-gcc" in the `CMAKE_FORCE_C_COMPILER` and `CMAKE_C_COMPILER` lines by the full path to the up-to-date version of gcc installed in the previous step. Do the same for "arm-none-eabi-g++" in the `CMAKE_FORCE_CXX_COMPILER` and `CMAKE_CXX_COMPILER` lines.
 
@@ -96,6 +96,13 @@ Clone the repository and let gcc do the work:
 git clone https://github.com/furrtek/portapack-havoc.git
 cd portapack-havoc
 git submodule update --init --recursive
+```
+If you didn't add gcc-arm-embedded compiler to the path (outlined above), then edit toolchain-arm-cortex-m.cmake file now to use the complete path to the compiler.
+```
+sed -i -e 's:arm-none-eabi-g:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g:g' firmware/toolchain-arm-cortex-m.cmake
+```
+
+```
 mkdir build
 cd build
 cmake ..
