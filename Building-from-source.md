@@ -21,7 +21,8 @@ sudo pip install pyyaml
 
 ```
 ---
-For Ubuntu:
+For Ubuntu x86 or x86_64:
+**This process is for cross compiling on an x86 platform and does not work on an Arm platform such as raspberry pi.**
 
 **NOTE: The PPA version of gcc-arm-embedded is no longer supported or available on Launchpad. The project has been migrated to [Arm's website](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm). The PPA install section has been replaced with the manual install version below.**
 
