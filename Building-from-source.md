@@ -22,7 +22,7 @@ sudo pip install pyyaml
 ```
 ---
 For Ubuntu:
-**NOTE: The PPA version of gcc-arm-embedded is no longer supported or available on Launchpad. The project has been migrated to [Arm's website](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm). The PPA install section has been replaced with the manual install version below.
+**NOTE: The PPA version of gcc-arm-embedded is no longer supported or available on Launchpad. The project has been migrated to [Arm's website](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm). The PPA install section has been replaced with the manual install version below.**
 
 **It is necessary to use the latest version of GCC-ARM** (version 6.3.1 20170620 and version 9 2019q4 are known to work).
 
