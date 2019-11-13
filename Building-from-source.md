@@ -36,12 +36,13 @@ sudo wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/RC2.
 ```
 sudo tar xjf gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2
 ```
-* Temporarily add compiler to path (needs to be done every time you open a new terminal), Permanently add compiler to path (only need to do once), or edit the {porta-pack_souce_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version).
+* Do one of the following: Temporarily add compiler to path, Permanently add compiler to path, or edit the porta-pack toolchain-arm-cortex-m.cmake file
+
 Temporarily add compiler to path (needs to be done every time you open a new terminal)
 ```
 export PATH=$PATH:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin
 ```
-or permanently add compiler to path (only need to do once but may make path variable too long or slow down the system a little)
+Permanently add compiler to path (only need to do once but may make path variable too long or slow down the system a little)
 ```
 sudo nano /etc/environment
 
@@ -49,7 +50,7 @@ sudo nano /etc/environment
 PATH="{existing path string}:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin"
 ...
 ```
-or edit the {porta-pack_souce_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version)
+Edit the {porta-pack_souce_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version)
 ```
 sed -i -e 's:arm-none-eabi-g:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g:g {porta-pack_source_folder}/firmware/toolchain-arm-cortex-m.cmake
 ```
