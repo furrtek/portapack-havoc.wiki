@@ -22,50 +22,70 @@ sudo pip install pyyaml
 ```
 ---
 For Ubuntu:
-There's a [PPA available](https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) that contains up to the latest GCC-ARM** 
+**NOTE: The PPA version of gcc-arm-embedded is no longer supported or available on Launchpad. The project has been migrated to [Arm's website](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm). The PPA install section has been replaced with the manual install version below.
 
-To add and update:
-```
-sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
-sudo apt-get update
-```
-Once you've updated your index, you can now install the package:
-```
-sudo apt-get install gcc-arm-embedded
-```
----
-**It is necessary to use the latest version of GCC-ARM** (6.3.1 20170620 works). The default Ubuntu package is outdated and will produce errors during compilation.
+**It is necessary to use the latest version of GCC-ARM** (version 6.3.1 20170620 and version 9 2019q4 are known to work).
 
-To install the arm.com version, unpack the files in /usr/local/gcc-arm-none-eabi-6-2017-q2-update/ for example, and edit the /firmware/toolchain-arm-cortex-m.cmake file.
+To install the arm.com version:
+* Download the [latest release](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) of gcc-arm-none-eabi and place in /opt. Check the [latest release](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) link for the URL if using wget from the CLI.
+```
+cd /opt
+sudo wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/RC2.1/gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2
+```
+* Unpack the tarball to the same directory
+```
+sudo tar xjf gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2
+```
+* Temporarily add compiler to path (needs to be done every time you open a new terminal), Permanently add compiler to path (only need to do once), or edit the {porta-pack_souce_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version).
+Temporarily add compiler to path (needs to be done every time you open a new terminal)
+```
+export PATH=$PATH:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin
+```
+or permanently add compiler to path (only need to do once but may make path variable too long or slow down the system a little)
+```
+sudo nano /etc/environment
 
-Replace "arm-none-eabi-gcc" in the `CMAKE_FORCE_C_COMPILER` and `CMAKE_C_COMPILER` lines by the full path to the up-to-date version of gcc. Do the same for "arm-none-eabi-g++" in the `CMAKE_FORCE_CXX_COMPILER` and `CMAKE_CXX_COMPILER` lines.
+...
+PATH="{existing path string}:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin"
+...
+```
+or edit the {porta-pack_souce_folder}/firmware/toolchain-arm-cortex-m.cmake file (needs to be done after downloading the latest version)
+```
+sed -i -e 's:arm-none-eabi-g:/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g:g {porta-pack_source_folder}/firmware/toolchain-arm-cortex-m.cmake
+```
+Replace "arm-none-eabi-gcc" in the `CMAKE_FORCE_C_COMPILER` and `CMAKE_C_COMPILER` lines by the full path to the up-to-date version of gcc installed in the previous step. Do the same for "arm-none-eabi-g++" in the `CMAKE_FORCE_CXX_COMPILER` and `CMAKE_CXX_COMPILER` lines.
 
 The beginning of the file should look like this:
 ```
 if(CMAKE_VERSION VERSION_LESS 3.6)
   include(CMakeForceCompiler)
-  CMAKE_FORCE_C_COMPILER(/usr/local/gcc-arm-none-eabi-6-2017-q2-update/bin/arm-none-eabi-gcc GNU)
-  CMAKE_FORCE_CXX_COMPILER(/usr/local/gcc-arm-none-eabi-6-2017-q2-update/bin/arm-none-eabi-g++ GNU)
+  CMAKE_FORCE_C_COMPILER(/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-gcc GNU)
+  CMAKE_FORCE_CXX_COMPILER(/opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g++ GNU)
 else()
-  set(CMAKE_C_COMPILER /usr/local/gcc-arm-none-eabi-6-2017-q2-update/bin/arm-none-eabi-gcc)
-  set(CMAKE_CXX_COMPILER /usr/local/gcc-arm-none-eabi-6-2017-q2-update/bin/arm-none-eabi-g++)
+  set(CMAKE_C_COMPILER /opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-gcc)
+  set(CMAKE_CXX_COMPILER /opt/gcc-arm-none-eabi-9-2019-q4-major/bin/arm-none-eabi-g++)
   set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
 endif()
 ```
 
-Then, install the other requirements if needed:
+* Then, install the other requirements if needed:
 
 ```
-sudo apt-get install dfu-util
-sudo apt-get install cmake
-sudo apt-get install git
+sudo apt install python
+sudo apt install python2.7
+sudo apt install dfu-util
+sudo apt install cmake
+sudo apt install git
 $ wget https://bootstrap.pypa.io/get-pip.py
 $ sudo python2.7 get-pip.py
 
 sudo pip install pyyaml
 
 ```
-
+NOTE: the command 'python' should point to python2.7. You can check with 
+```
+python --version
+```
 ---
 
 Clone the repository and let gcc do the work:
