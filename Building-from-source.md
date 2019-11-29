@@ -84,6 +84,12 @@ $ wget https://bootstrap.pypa.io/get-pip.py
 $ sudo python2.7 get-pip.py
 
 sudo pip install pyyaml
+sudo pip install image  (for building world map with adsb_map.py later)
+
+
+
+
+
 
 ```
 NOTE: the command 'python' should point to python2.7. You can check with 
