@@ -6,6 +6,18 @@ Retrieved info is the ICAO identifier (hex number), callsign, position, airline 
 
 Everything is logged in the `adsb.txt` file.
 
+# Setup
+
+1. Copy the contents of `sdcard/` from this repo onto the root of a microSD card (FAT formatted)
+2. Download the `airlines.txt` ADS-B dataset from somewhere like http://xdeco.org/?page_id=30 (`AcarSDeco2/datasets/airlines.txt`) to `sdcard/ADSB/airlines.txt`
+3. Generate the `airlines.db` and `world_map.bin` files
+```
+cd firmware/tools
+python2 adsb_db.py
+python2 adsb_map.py
+```
+4. Put the microSD card into the portapack and reboot, then go to the ADS-B receiver. Flights should now show up with their airline and GPS location on the world map image.
+
 # Troubleshooting
 
 You should easily receive ADS-B frames outdoors with a simple telescopic antenna and the default LNA:40 VGA:40 AMP:0 settings. I've already had valid position data from aircraft more than 30km away in clear weather.
